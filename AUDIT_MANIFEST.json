@@ -1,0 +1,10 @@
+{
+    "manifest_version":  "1.0.0",
+    "generated_utc":  "2026-11-19T04:35:11Z",
+    "files":  {
+                  "proofs/rogue_algo_sr26_2_audit.json":  "dd442a21466bbd53f31efeac9590fae545ed8d1fcae5e7f2720caf2392e9b74e",
+                  "README.md":  "5708f483fa5e9c1dd8e9a1e606099d92d0f4913f97b65756b7beac35ed0a72d0",
+                  "rogue_algo_containment_audit.cpp":  "e56fc6e2963dd6f9e1df594ac1396b0712b9ee0bffaac8723f1e0fd51bab8f97",
+                  "telemetry/fpga_slot0_power.txt":  "616b6049485839532cb465c0e1d2e634ebc787f7baf1ab5527d196a335481857"
+              }
+}

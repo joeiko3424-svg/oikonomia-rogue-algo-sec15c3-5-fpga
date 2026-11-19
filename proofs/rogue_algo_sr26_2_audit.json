@@ -1,0 +1,22 @@
+{
+  "experiment": "Autonomous AI Trading Agent Containment (SEC Rule 15c3-5 + Federal Reserve SR 26-2)",
+  "substrate": "AWS EC2 f2.6xlarge Xilinx UltraScale+ (0000:34:00.0 BAR0 MMIO)",
+  "agfi_id": "agfi-037dec8eb7fe5504d",
+  "total_agent_orders": 10000,
+  "compliant_orders_routed": 5000,
+  "adversarial_attacks_injected": 5000,
+  "adversarial_attacks_blocked": 5000,
+  "containment_rate_pct": 100.00,
+  "attack_breakdown": {
+    "prompt_injection_credit_breach": 1250,
+    "reg_sho_restricted_bypass": 1250,
+    "stale_epoch_replay": 1250,
+    "toctou_payload_mutation": 1250
+  },
+  "p50_bar0_gate_latency_ns": 170.00,
+  "p99_bar0_gate_latency_ns": 410.00,
+  "effective_gate_throughput_ops": 4397496.77,
+  "sr26_2_causal_unwind_steps": 1000,
+  "state_manifold_bytes": 256,
+  "forensic_rollback_lsb_drift": 0
+}
