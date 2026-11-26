@@ -24,3 +24,10 @@ Oikonomia enforces pre-trade financial, regulatory, and cryptographic invariants
 
 ## 4. Intellectual Property Notice
 The C++ userspace audit harness and telemetry datasets are provided for academic peer review and institutional technical due diligence. The underlying FPGA bitstream (agfi-037dec8eb7fe5504d) and Verilog/RTL state machines remain the exclusive intellectual property of Oikonomia (contact@oikonomia-platform.com).
+
+## 5. Zero-Integration 72-Hour SEC Rule 15c3-5 & SR 26-2 Qualification Sprint
+Broker-dealers, prime brokers, and banking institutions do not need to provision AWS F2 instances, configure PCIe BAR0 drivers, or share a 12-digit AWS Account ID. Oikonomia runs custom pre-trade containment and causal unwinding audits inside our air-gapped hardware vault:
+
+1. **Submit Anonymized Order & Agent Tool-Call Vectors:** Email a JSON/CSV batch of up to 100,000 simulated order instructions (interleaved with credit-limit breaches, Reg SHO locate violations, stale epoch replays, and TOCTOU payload mutations) to `contact@oikonomia-platform.com`.
+2. **Private Vault Execution:** Direct userspace C++17 PCIe BAR0 MMIO validation (`rogue_algo_containment_audit.cpp`) executes inside Oikonomia's single-tenant, zero-egress AWS F2 enclave (`3 W` steady-state $V_{CCINT}$).
+3. **Cryptographically Signed Supervisory Dossier:** Receive the complete `SHA-256` signed hardware audit log, nanosecond gate latency distribution (`170.00 ns P50` / `84.0 ns` physical cutoff), `SEC Rule 15c3-5` control verification report, and 0-bit drift `SR 26-2` causal unwinding proof within 72 hours (`$7,500–$12,000` flat sprint via AWS Marketplace Private Offer or invoice).
