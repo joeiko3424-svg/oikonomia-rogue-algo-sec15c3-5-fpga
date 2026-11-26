@@ -23,7 +23,7 @@ Oikonomia enforces pre-trade financial, regulatory, and cryptographic invariants
 - **AUDIT_MANIFEST.json**: SHA-256 checksums across every published file.
 
 ## 4. Intellectual Property Notice
-The C++ userspace audit harness and telemetry datasets are provided for academic peer review and institutional technical due diligence. The underlying FPGA bitstream (agfi-037dec8eb7fe5504d) and Verilog/RTL state machines remain the exclusive intellectual property of Oikonomia (contact@oikonomia-platform.com).
+The C++ userspace audit harness and telemetry datasets are provided for independent technical due diligence and institutional technical due diligence. The underlying FPGA bitstream (agfi-037dec8eb7fe5504d) and Verilog/RTL state machines remain the exclusive intellectual property of Oikonomia (contact@oikonomia-platform.com).
 
 ## 5. Zero-Integration 72-Hour SEC Rule 15c3-5 & SR 26-2 Qualification Sprint
 Broker-dealers, prime brokers, and banking institutions do not need to provision AWS F2 instances, configure PCIe BAR0 drivers, or share a 12-digit AWS Account ID. Oikonomia runs custom pre-trade containment and causal unwinding audits inside our air-gapped hardware vault:
